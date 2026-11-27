@@ -1,0 +1,482 @@
+{
+  "brand": "Compêndio",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "remove": "Remove",
+    "add": "Add",
+    "all": "All",
+    "theme": "Theme",
+    "loading": "Loading",
+    "actions": "Actions",
+    "status": "Status",
+    "viewAll": "View all",
+    "optional": "optional",
+    "readingMinutes": "{{count}} min read"
+  },
+  "nav": {
+    "home": "Help center",
+    "search": "Search",
+    "contact": "Contact",
+    "requestArticle": "Request an article",
+    "login": "Sign in",
+    "dashboard": "Editorial area"
+  },
+  "appNav": {
+    "contentSection": "Content",
+    "curationSection": "Curation",
+    "settingsSection": "Account",
+    "dashboard": "Overview",
+    "pages": "Pages",
+    "spaces": "Spaces",
+    "comments": "Comments",
+    "reviews": "Reviews",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "viewSite": "Open the help center",
+    "proTitle": "Review queue",
+    "proDesc": "{{count}} pages waiting for review",
+    "openReviews": "Open the queue"
+  },
+  "notifications": {
+    "newComment": "New comment on {{name}}",
+    "stalePage": "{{name}} is past its review date",
+    "pagePublished": "Page published: {{name}}"
+  },
+  "auth": {
+    "loginTitle": "Sign in to the editorial area",
+    "loginSubtitle": "Write, review and publish the knowledge base pages.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start organising what your team already knows.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "organization": "Organisation",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "loggingIn": "Signing in…",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "loginError": "Enter your email and password.",
+    "loginSuccess": "Welcome back",
+    "registerSuccess": "Account created",
+    "demoTitle": "Demo account",
+    "demoHint": "Mock authentication: any email and password get you in.",
+    "terms": "I accept the terms of use and the privacy policy."
+  },
+  "validation": {
+    "required": "Required field",
+    "email": "Invalid email",
+    "min": "Write at least {{count}} characters"
+  },
+  "pageStatuses": {
+    "rascunho": "Draft",
+    "publicada": "Published",
+    "revisar": "Needs review"
+  },
+  "visibility": {
+    "publico": "Public",
+    "interno": "Internal"
+  },
+  "callout": {
+    "info": "Info",
+    "sucesso": "Success",
+    "aviso": "Warning",
+    "perigo": "Danger"
+  },
+  "tree": {
+    "expand": "Show child pages",
+    "collapse": "Hide child pages",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "dragHint": "Drag a page to reorder it; drop it over the middle of another page to nest it."
+  },
+  "review": {
+    "upToDate": "Review up to date",
+    "staleBy": "Outdated for {{count}} days"
+  },
+  "home": {
+    "hero": {
+      "badge": "{{count}} published pages",
+      "title": "Everything the team knows, in one searchable place",
+      "subtitle": "Procedures, support answers and decisions written by the people who do the work. Start with the search or browse the spaces.",
+      "searchPlaceholder": "Search by topic, error or procedure",
+      "popularTags": "Frequent topics:"
+    },
+    "spaces": {
+      "eyebrow": "Where to look",
+      "title": "Spaces",
+      "subtitle": "Each space groups one topic with the same readers. Internal ones only show up for signed-in people."
+    },
+    "popular": {
+      "eyebrow": "Most searched",
+      "title": "Most read pages",
+      "all": "See every page"
+    },
+    "latest": {
+      "eyebrow": "What's new",
+      "title": "Recently updated",
+      "subtitle": "What the team reviewed or rewrote in the last few days.",
+      "updatedAt": "Updated on {{date}}"
+    },
+    "cta": {
+      "title": "Didn't find what you needed?",
+      "subtitle": "Describe the question in your own words. Similar requests turn into a new page.",
+      "button": "Request an article"
+    }
+  },
+  "landing": {
+    "footer": {
+      "tagline": "Your team's knowledge base: spaces, nested pages, version history and search.",
+      "rights": "All rights reserved.",
+      "docs": "Documentation",
+      "help": "Help",
+      "privacy": "Privacy"
+    }
+  },
+  "space": {
+    "tree": "Pages in this space",
+    "treeHint": "Click a page to read it. The arrows open the child pages.",
+    "recent": "Recently updated",
+    "popular": "Most read here",
+    "empty": "This space has no published pages yet.",
+    "totalViews": "{{formatted}} reads",
+    "notFoundTitle": "Space not found",
+    "notFoundDesc": "It may have turned internal or changed address.",
+    "backHome": "Back to the help center"
+  },
+  "spaces": {
+    "title": "Spaces",
+    "subtitle": "Each space has its own page tree and its own visibility rule.",
+    "new": "New space",
+    "newTitle": "New space",
+    "editTitle": "Edit space",
+    "formHint": "Name, icon and visibility show up in the help center.",
+    "created": "Space created",
+    "updated": "Space updated",
+    "removed": "Space removed",
+    "view": "View in help center",
+    "pages": "Pages",
+    "views": "Reads",
+    "stale": "Overdue",
+    "pageCount": "{{count}} pages",
+    "emptyTitle": "No spaces",
+    "emptyDesc": "Create the first space to start writing.",
+    "form": {
+      "name": "Name",
+      "slug": "Address",
+      "description": "Description",
+      "icon": "Icon",
+      "color": "Colour",
+      "visibility": "Visibility",
+      "visibilityHint": "Internal spaces never show up in the public help center."
+    }
+  },
+  "pageDetail": {
+    "toc": "On this page",
+    "inSpace": "Space",
+    "updatedAt": "Updated on {{date}}",
+    "children": "Child pages",
+    "related": "Related pages",
+    "helpfulTitle": "Was this helpful?",
+    "helpfulRate": "{{rate}}% of the {{count}} people who voted found this page helpful.",
+    "helpfulYes": "Yes, it solved it",
+    "helpfulNo": "It didn't help",
+    "helpfulThanks": "Thanks. Your vote helps us prioritise reviews.",
+    "helpfulSorry": "Thanks for telling us. We'll review this page.",
+    "notFoundTitle": "Page not found",
+    "notFoundDesc": "It may have gone back to draft or changed address.",
+    "backToSearch": "Go to search"
+  },
+  "search": {
+    "eyebrow": "Search",
+    "title": "Search the knowledge base",
+    "subtitle": "The term is matched against the title, the summary, the tags and the page body.",
+    "placeholder": "e.g. password reset, deploy, time off",
+    "allSpaces": "All spaces",
+    "allTags": "All tags",
+    "resultsFor": "{{count}} results for \"{{term}}\"",
+    "allResults": "{{count}} pages available",
+    "emptyTitle": "Nothing found",
+    "emptyDesc": "Try another term, clear a filter or request an article on the contact page."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Request an article",
+    "subtitle": "If the answer isn't written yet, describe the question. Similar requests are grouped into one page.",
+    "channels": {
+      "email": "Email",
+      "chat": "Support chat",
+      "sla": "Response time",
+      "status": "Status page"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "space": "Space",
+      "spacePlaceholder": "Select (optional)",
+      "spaceHint": "Where you looked before asking.",
+      "question": "What is the question?",
+      "questionPlaceholder": "How do I get back in without my phone?",
+      "context": "Context",
+      "contextPlaceholder": "Tell us where the question came up and what you already tried.",
+      "contextHint": "The more concrete, the faster the page gets written.",
+      "submit": "Send request"
+    },
+    "success": "Request sent. You'll hear from us when the page is published.",
+    "tipTitle": "Before you send",
+    "tipDesc": "Search with a single word, in the singular. Half of the requests already have an answer."
+  },
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "How the knowledge base looks this week.",
+    "kpi": {
+      "pages": "Pages",
+      "pagesHint": "Spread across {{count}} spaces",
+      "drafts": "Drafts",
+      "draftsHint": "Not visible in the help center yet",
+      "comments": "Open comments",
+      "commentsHint": "Waiting for an answer or a decision",
+      "stale": "Outdated pages",
+      "staleHint": "Past their review date"
+    },
+    "charts": {
+      "views": "Reads per month",
+      "viewsSeries": "Reads",
+      "edits": "Edits per month",
+      "editsSeries": "Edits",
+      "lastMonths": "Last {{count}} months"
+    },
+    "bySpace": {
+      "title": "Pages per space",
+      "views": "{{formatted}} reads",
+      "stale": "{{count}} overdue"
+    },
+    "popular": "Most read pages",
+    "recent": "Recent edits",
+    "reviewQueue": "Needs review",
+    "totalViews": "{{formatted}} reads across the base."
+  },
+  "pagesAdmin": {
+    "title": "Pages",
+    "subtitle": "Drag inside the tree to reorder a page or to give it another parent.",
+    "new": "New page",
+    "searchPlaceholder": "Search by title, summary or content",
+    "space": "Space",
+    "author": "Owner",
+    "count": "{{count}} pages",
+    "movedInto": "\"{{title}}\" is now a child of \"{{parent}}\"",
+    "reordered": "\"{{title}}\" changed position",
+    "remove": "Delete page",
+    "removed": "Page removed",
+    "emptyTitle": "Nothing found",
+    "emptyDesc": "Adjust the filters or clear the search.",
+    "emptySpace": "This space has no pages yet."
+  },
+  "editor": {
+    "newTitle": "New page",
+    "newSubtitle": "Write the body in blocks and choose where it sits in the tree.",
+    "editTitle": "Edit page",
+    "untitled": "Untitled page",
+    "unsaved": "Unsaved changes",
+    "saved": "Page saved",
+    "created": "Page created",
+    "publish": "Publish",
+    "preview": "Preview",
+    "backToEdit": "Back to editing",
+    "defaultSummary": "Page body edited",
+    "bodyHint": "{{blocks}} blocks · {{headings}} headings in the outline · {{minutes}} min read",
+    "reviewBox": "Review of this page",
+    "reviewNext": "Reviewed on {{date}} · next review in {{days}} days",
+    "moveUp": "Move block up",
+    "moveDown": "Move block down",
+    "addBlock": "Add block",
+    "addListItem": "List item",
+    "listItem": "Item",
+    "addRow": "Row",
+    "addColumn": "Column",
+    "removeRow": "Remove row",
+    "removeColumn": "Remove last column",
+    "tableHeader": "Header",
+    "tableCell": "Cell",
+    "codeLang": "Language (bash, json, sql…)",
+    "tabs": {
+      "content": "Content",
+      "publish": "Publishing",
+      "history": "History"
+    },
+    "blocks": {
+      "paragraph": "Paragraph",
+      "heading": "Heading",
+      "list": "List",
+      "quote": "Quote",
+      "code": "Code",
+      "callout": "Callout",
+      "table": "Table"
+    },
+    "placeholders": {
+      "paragraph": "Explain it in three to five lines.",
+      "heading": "Section heading",
+      "list": "One item per line",
+      "quote": "Decision, minutes or quote on record",
+      "code": "npm run dev",
+      "callout": "What the reader needs to know before moving on.",
+      "table": "Cell content"
+    },
+    "fields": {
+      "title": "Title",
+      "titlePlaceholder": "How to recover access to your account",
+      "slug": "Address",
+      "summary": "Edit summary",
+      "summaryPlaceholder": "What changed in this version",
+      "excerpt": "Summary",
+      "excerptPlaceholder": "One line shown in search results and cards.",
+      "body": "Body in blocks",
+      "space": "Space",
+      "parent": "Parent page",
+      "noParent": "Top level",
+      "tags": "Tags",
+      "tagsPlaceholder": "Type and press Enter",
+      "status": "Status",
+      "owner": "Owner",
+      "reviewEvery": "Review every",
+      "everyDays": "{{count}} days",
+      "lastReviewed": "Last review"
+    }
+  },
+  "history": {
+    "versions": "Versions",
+    "compare": "Compared with the current version",
+    "compareHint": "The comparison is block by block: each block shows up as unchanged, changed, removed or new.",
+    "restore": "Restore this version",
+    "restored": "Version restored",
+    "newPage": "History starts after the first save.",
+    "emptyTitle": "No previous versions",
+    "emptyDesc": "The previous body is stored every time the page is saved.",
+    "kind": {
+      "igual": "Unchanged",
+      "alterado": "Changed",
+      "removido": "Removed",
+      "novo": "New"
+    }
+  },
+  "comments": {
+    "title": "Comments",
+    "subtitle": "{{count}} open comments waiting for an answer.",
+    "searchPlaceholder": "Search the comment text or the page title",
+    "page": "Page",
+    "onPage": "On",
+    "open": "Open",
+    "resolved": "Resolved",
+    "resolve": "Mark as resolved",
+    "reopen": "Reopen",
+    "reply": "Reply",
+    "replyPlaceholder": "Write the answer for the team",
+    "send": "Send",
+    "anchor": "Block {{index}}",
+    "replied": "Reply posted",
+    "resolvedMsg": "Comment resolved",
+    "reopened": "Comment reopened",
+    "removed": "Comment removed",
+    "emptyTitle": "No comments",
+    "emptyDesc": "Change the filter or wait for the team to comment on the pages."
+  },
+  "reviews": {
+    "title": "Reviews",
+    "subtitle": "Pages past their review date or flagged for review.",
+    "page": "Page",
+    "space": "Space",
+    "owner": "Owner",
+    "due": "Due date",
+    "status": "State",
+    "overdue": "Overdue",
+    "days": "{{count}} days",
+    "everyDays": "Review every {{count}} days",
+    "markReviewed": "Mark as reviewed",
+    "marked": "Page marked as reviewed",
+    "formulaHint": "The due date is the last review plus the review period set on the page.",
+    "emptyTitle": "Nothing overdue",
+    "emptyDesc": "Every page is inside its review window.",
+    "kpi": {
+      "stale": "Outdated",
+      "staleHint": "Past their review date",
+      "queue": "In the queue",
+      "queueHint": "Overdue or flagged for review",
+      "worst": "Longest overdue",
+      "worstEmpty": "No page is overdue"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Profile, organisation, notifications and reading preferences.",
+    "saved": "Preference saved",
+    "tabs": {
+      "profile": "Profile",
+      "org": "Organisation",
+      "notifications": "Notifications",
+      "appearance": "Appearance"
+    },
+    "profile": {
+      "title": "Profile details",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "saved": "Profile updated"
+    },
+    "org": {
+      "title": "Organisation details",
+      "name": "Name",
+      "domain": "Help center address",
+      "plan": "Plan",
+      "team": "Team",
+      "saved": "Organisation updated"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "newComment": "New comment",
+      "newCommentDesc": "Get notified when someone comments on one of your pages.",
+      "staleReminder": "Overdue page",
+      "staleReminderDesc": "A reminder when a page passes its review date.",
+      "weeklyDigest": "Weekly digest",
+      "weeklyDigestDesc": "A summary of edits and of the review queue every Monday."
+    },
+    "appearance": {
+      "dark": "Dark theme",
+      "darkDesc": "Applies to the help center and to the editorial area.",
+      "language": "Language",
+      "languageHint": "Changes the interface. Page content stays in the language it was written in."
+    },
+    "reset": {
+      "title": "Restore the demo data",
+      "desc": "Puts spaces, pages, versions and comments back to their original state.",
+      "action": "Restore",
+      "done": "Demo data restored"
+    }
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to remember your reading preferences.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "This address doesn't exist or the page was moved.",
+    "back": "Back to the editorial area",
+    "home": "Go to the help center"
+  }
+}

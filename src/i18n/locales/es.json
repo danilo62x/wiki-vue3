@@ -1,0 +1,482 @@
+{
+  "brand": "Compêndio",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Sin resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "back": "Volver",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "edit": "Editar",
+    "remove": "Eliminar",
+    "add": "Añadir",
+    "all": "Todos",
+    "theme": "Tema",
+    "loading": "Cargando",
+    "actions": "Acciones",
+    "status": "Estado",
+    "viewAll": "Ver todo",
+    "optional": "opcional",
+    "readingMinutes": "{{count}} min de lectura"
+  },
+  "nav": {
+    "home": "Centro de ayuda",
+    "search": "Buscar",
+    "contact": "Contacto",
+    "requestArticle": "Pedir un artículo",
+    "login": "Entrar",
+    "dashboard": "Área editorial"
+  },
+  "appNav": {
+    "contentSection": "Contenido",
+    "curationSection": "Curaduría",
+    "settingsSection": "Cuenta",
+    "dashboard": "Resumen",
+    "pages": "Páginas",
+    "spaces": "Espacios",
+    "comments": "Comentarios",
+    "reviews": "Revisiones",
+    "settings": "Configuración",
+    "notifications": "Notificaciones",
+    "collapse": "Contraer el menú",
+    "logout": "Salir",
+    "viewSite": "Ver el centro de ayuda",
+    "proTitle": "Cola de revisiones",
+    "proDesc": "{{count}} páginas esperando revisión",
+    "openReviews": "Abrir la cola"
+  },
+  "notifications": {
+    "newComment": "Nuevo comentario en {{name}}",
+    "stalePage": "{{name}} pasó su fecha de revisión",
+    "pagePublished": "Página publicada: {{name}}"
+  },
+  "auth": {
+    "loginTitle": "Entrar al área editorial",
+    "loginSubtitle": "Escribe, revisa y publica las páginas de la base de conocimiento.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Empieza a ordenar lo que tu equipo ya sabe.",
+    "email": "Correo",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "organization": "Organización",
+    "remember": "Mantener la sesión",
+    "forgot": "Olvidé la contraseña",
+    "loginCta": "Entrar",
+    "registerCta": "Crear cuenta",
+    "loggingIn": "Entrando…",
+    "noAccount": "¿Todavía no tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginLink": "Entrar",
+    "loginError": "Escribe el correo y la contraseña.",
+    "loginSuccess": "Bienvenida de vuelta",
+    "registerSuccess": "Cuenta creada",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Autenticación ficticia: cualquier correo y contraseña entran.",
+    "terms": "Acepto los términos de uso y la política de privacidad."
+  },
+  "validation": {
+    "required": "Campo obligatorio",
+    "email": "Correo inválido",
+    "min": "Escribe al menos {{count}} caracteres"
+  },
+  "pageStatuses": {
+    "rascunho": "Borrador",
+    "publicada": "Publicada",
+    "revisar": "Por revisar"
+  },
+  "visibility": {
+    "publico": "Público",
+    "interno": "Interno"
+  },
+  "callout": {
+    "info": "Información",
+    "sucesso": "Éxito",
+    "aviso": "Advertencia",
+    "perigo": "Peligro"
+  },
+  "tree": {
+    "expand": "Mostrar las páginas hijas",
+    "collapse": "Ocultar las páginas hijas",
+    "moveUp": "Subir",
+    "moveDown": "Bajar",
+    "dragHint": "Arrastra una página para reordenarla; suéltala sobre el centro de otra para anidarla."
+  },
+  "review": {
+    "upToDate": "Revisión al día",
+    "staleBy": "Desactualizada hace {{count}} días"
+  },
+  "home": {
+    "hero": {
+      "badge": "{{count}} páginas publicadas",
+      "title": "Todo lo que el equipo sabe, en un lugar donde se puede buscar",
+      "subtitle": "Procedimientos, respuestas de soporte y decisiones escritas por quienes hacen el trabajo. Empieza por la búsqueda o navega por los espacios.",
+      "searchPlaceholder": "Busca por tema, error o procedimiento",
+      "popularTags": "Temas frecuentes:"
+    },
+    "spaces": {
+      "eyebrow": "Dónde buscar",
+      "title": "Espacios",
+      "subtitle": "Cada espacio reúne un tema con los mismos lectores. Los internos solo aparecen para quien tiene cuenta."
+    },
+    "popular": {
+      "eyebrow": "Más buscadas",
+      "title": "Páginas más leídas",
+      "all": "Ver todas las páginas"
+    },
+    "latest": {
+      "eyebrow": "Novedades",
+      "title": "Actualizadas hace poco",
+      "subtitle": "Lo que el equipo revisó o reescribió en los últimos días.",
+      "updatedAt": "Actualizada el {{date}}"
+    },
+    "cta": {
+      "title": "¿No encontraste lo que buscabas?",
+      "subtitle": "Describe la duda con tus palabras. Los pedidos parecidos se convierten en una página nueva.",
+      "button": "Pedir un artículo"
+    }
+  },
+  "landing": {
+    "footer": {
+      "tagline": "La base de conocimiento del equipo: espacios, páginas anidadas, historial de versiones y búsqueda.",
+      "rights": "Todos los derechos reservados.",
+      "docs": "Documentación",
+      "help": "Ayuda",
+      "privacy": "Privacidad"
+    }
+  },
+  "space": {
+    "tree": "Páginas del espacio",
+    "treeHint": "Haz clic en una página para leerla. Las flechas abren las páginas hijas.",
+    "recent": "Actualizadas hace poco",
+    "popular": "Más leídas del espacio",
+    "empty": "Este espacio todavía no tiene páginas publicadas.",
+    "totalViews": "{{formatted}} lecturas",
+    "notFoundTitle": "Espacio no encontrado",
+    "notFoundDesc": "Puede haber pasado a interno o cambiado de dirección.",
+    "backHome": "Volver al centro de ayuda"
+  },
+  "spaces": {
+    "title": "Espacios",
+    "subtitle": "Cada espacio tiene su propio árbol de páginas y su propia regla de visibilidad.",
+    "new": "Nuevo espacio",
+    "newTitle": "Nuevo espacio",
+    "editTitle": "Editar espacio",
+    "formHint": "El nombre, el ícono y la visibilidad aparecen en el centro de ayuda.",
+    "created": "Espacio creado",
+    "updated": "Espacio actualizado",
+    "removed": "Espacio eliminado",
+    "view": "Ver en el centro de ayuda",
+    "pages": "Páginas",
+    "views": "Lecturas",
+    "stale": "Vencidas",
+    "pageCount": "{{count}} páginas",
+    "emptyTitle": "Ningún espacio",
+    "emptyDesc": "Crea el primer espacio para empezar a escribir.",
+    "form": {
+      "name": "Nombre",
+      "slug": "Dirección",
+      "description": "Descripción",
+      "icon": "Ícono",
+      "color": "Color",
+      "visibility": "Visibilidad",
+      "visibilityHint": "Un espacio interno nunca aparece en el centro de ayuda público."
+    }
+  },
+  "pageDetail": {
+    "toc": "En esta página",
+    "inSpace": "Espacio",
+    "updatedAt": "Actualizada el {{date}}",
+    "children": "Páginas hijas",
+    "related": "Páginas relacionadas",
+    "helpfulTitle": "¿Te sirvió?",
+    "helpfulRate": "El {{rate}}% de las {{count}} personas que votaron encontró útil esta página.",
+    "helpfulYes": "Sí, lo resolvió",
+    "helpfulNo": "No me sirvió",
+    "helpfulThanks": "Gracias. Tu voto ayuda a priorizar las revisiones.",
+    "helpfulSorry": "Gracias por avisar. Vamos a revisar esta página.",
+    "notFoundTitle": "Página no encontrada",
+    "notFoundDesc": "Puede haber vuelto a borrador o cambiado de dirección.",
+    "backToSearch": "Ir a la búsqueda"
+  },
+  "search": {
+    "eyebrow": "Búsqueda",
+    "title": "Buscar en la base",
+    "subtitle": "El término se busca en el título, el resumen, las etiquetas y el cuerpo de la página.",
+    "placeholder": "Ej.: recuperar contraseña, deploy, vacaciones",
+    "allSpaces": "Todos los espacios",
+    "allTags": "Todas las etiquetas",
+    "resultsFor": "{{count}} resultados para \"{{term}}\"",
+    "allResults": "{{count}} páginas disponibles",
+    "emptyTitle": "No encontramos nada",
+    "emptyDesc": "Prueba otro término, quita un filtro o pide un artículo en la página de contacto."
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pide un artículo",
+    "subtitle": "Si la respuesta todavía no existe, describe la duda. Los pedidos parecidos se agrupan en una sola página.",
+    "channels": {
+      "email": "Correo",
+      "chat": "Chat con soporte",
+      "sla": "Plazo de respuesta",
+      "status": "Página de estado"
+    },
+    "form": {
+      "name": "Nombre",
+      "email": "Correo",
+      "space": "Espacio",
+      "spacePlaceholder": "Selecciona (opcional)",
+      "spaceHint": "Dónde buscaste antes de preguntar.",
+      "question": "¿Cuál es la duda?",
+      "questionPlaceholder": "¿Cómo recupero el acceso sin el celular?",
+      "context": "Contexto",
+      "contextPlaceholder": "Cuéntanos en qué situación apareció la duda y qué intentaste.",
+      "contextHint": "Cuanto más concreto, más rápido se escribe la página.",
+      "submit": "Enviar pedido"
+    },
+    "success": "Pedido enviado. Te avisamos cuando la página esté publicada.",
+    "tipTitle": "Antes de enviar",
+    "tipDesc": "Busca con una sola palabra, en singular. La mitad de los pedidos ya tiene respuesta escrita."
+  },
+  "dashboard": {
+    "title": "Resumen",
+    "subtitle": "Cómo está la base de conocimiento esta semana.",
+    "kpi": {
+      "pages": "Páginas",
+      "pagesHint": "Repartidas en {{count}} espacios",
+      "drafts": "Borradores",
+      "draftsHint": "Todavía no aparecen en el centro de ayuda",
+      "comments": "Comentarios abiertos",
+      "commentsHint": "Esperando respuesta o decisión",
+      "stale": "Páginas desactualizadas",
+      "staleHint": "Pasaron su fecha de revisión"
+    },
+    "charts": {
+      "views": "Lecturas por mes",
+      "viewsSeries": "Lecturas",
+      "edits": "Ediciones por mes",
+      "editsSeries": "Ediciones",
+      "lastMonths": "Últimos {{count}} meses"
+    },
+    "bySpace": {
+      "title": "Páginas por espacio",
+      "views": "{{formatted}} lecturas",
+      "stale": "{{count}} vencidas"
+    },
+    "popular": "Páginas más leídas",
+    "recent": "Ediciones recientes",
+    "reviewQueue": "Necesita revisión",
+    "totalViews": "{{formatted}} lecturas acumuladas en la base."
+  },
+  "pagesAdmin": {
+    "title": "Páginas",
+    "subtitle": "Arrastra dentro del árbol para reordenar o para cambiar la página de padre.",
+    "new": "Nueva página",
+    "searchPlaceholder": "Buscar por título, resumen o contenido",
+    "space": "Espacio",
+    "author": "Responsable",
+    "count": "{{count}} páginas",
+    "movedInto": "\"{{title}}\" ahora es hija de \"{{parent}}\"",
+    "reordered": "\"{{title}}\" cambió de posición",
+    "remove": "Eliminar la página",
+    "removed": "Página eliminada",
+    "emptyTitle": "No encontramos nada",
+    "emptyDesc": "Ajusta los filtros o limpia la búsqueda.",
+    "emptySpace": "Este espacio todavía no tiene páginas."
+  },
+  "editor": {
+    "newTitle": "Nueva página",
+    "newSubtitle": "Escribe el cuerpo en bloques y elige dónde entra en el árbol.",
+    "editTitle": "Editar página",
+    "untitled": "Página sin título",
+    "unsaved": "Cambios sin guardar",
+    "saved": "Página guardada",
+    "created": "Página creada",
+    "publish": "Publicar",
+    "preview": "Vista previa",
+    "backToEdit": "Volver a editar",
+    "defaultSummary": "Edición del cuerpo de la página",
+    "bodyHint": "{{blocks}} bloques · {{headings}} títulos en el sumario · {{minutes}} min de lectura",
+    "reviewBox": "Revisión de esta página",
+    "reviewNext": "Revisada el {{date}} · próxima revisión en {{days}} días",
+    "moveUp": "Subir el bloque",
+    "moveDown": "Bajar el bloque",
+    "addBlock": "Añadir bloque",
+    "addListItem": "Elemento de la lista",
+    "listItem": "Elemento",
+    "addRow": "Fila",
+    "addColumn": "Columna",
+    "removeRow": "Eliminar la fila",
+    "removeColumn": "Eliminar la última columna",
+    "tableHeader": "Encabezado",
+    "tableCell": "Celda",
+    "codeLang": "Lenguaje (bash, json, sql…)",
+    "tabs": {
+      "content": "Contenido",
+      "publish": "Publicación",
+      "history": "Historial"
+    },
+    "blocks": {
+      "paragraph": "Párrafo",
+      "heading": "Título",
+      "list": "Lista",
+      "quote": "Cita",
+      "code": "Código",
+      "callout": "Destacado",
+      "table": "Tabla"
+    },
+    "placeholders": {
+      "paragraph": "Explícalo en tres a cinco líneas.",
+      "heading": "Título de la sección",
+      "list": "Un elemento por línea",
+      "quote": "Decisión, acta o frase registrada",
+      "code": "npm run dev",
+      "callout": "Lo que el lector necesita saber antes de seguir.",
+      "table": "Contenido de la celda"
+    },
+    "fields": {
+      "title": "Título",
+      "titlePlaceholder": "Cómo recuperar el acceso a la cuenta",
+      "slug": "Dirección",
+      "summary": "Resumen de la edición",
+      "summaryPlaceholder": "Qué cambió en esta versión",
+      "excerpt": "Resumen",
+      "excerptPlaceholder": "Una línea que aparece en la búsqueda y en las tarjetas.",
+      "body": "Cuerpo en bloques",
+      "space": "Espacio",
+      "parent": "Página madre",
+      "noParent": "Primer nivel",
+      "tags": "Etiquetas",
+      "tagsPlaceholder": "Escribe y pulsa Enter",
+      "status": "Estado",
+      "owner": "Responsable",
+      "reviewEvery": "Revisar cada",
+      "everyDays": "{{count}} días",
+      "lastReviewed": "Última revisión"
+    }
+  },
+  "history": {
+    "versions": "Versiones",
+    "compare": "Comparación con la versión actual",
+    "compareHint": "La comparación es bloque a bloque: cada bloque aparece como igual, alterado, eliminado o nuevo.",
+    "restore": "Restaurar esta versión",
+    "restored": "Versión restaurada",
+    "newPage": "El historial empieza después del primer guardado.",
+    "emptyTitle": "Sin versiones anteriores",
+    "emptyDesc": "El cuerpo anterior se guarda cada vez que la página se guarda.",
+    "kind": {
+      "igual": "Igual",
+      "alterado": "Alterado",
+      "removido": "Eliminado",
+      "novo": "Nuevo"
+    }
+  },
+  "comments": {
+    "title": "Comentarios",
+    "subtitle": "{{count}} comentarios abiertos esperando respuesta.",
+    "searchPlaceholder": "Buscar en el texto del comentario o en el título de la página",
+    "page": "Página",
+    "onPage": "En",
+    "open": "Abierto",
+    "resolved": "Resuelto",
+    "resolve": "Marcar como resuelto",
+    "reopen": "Reabrir",
+    "reply": "Responder",
+    "replyPlaceholder": "Escribe la respuesta para el equipo",
+    "send": "Enviar",
+    "anchor": "Bloque {{index}}",
+    "replied": "Respuesta publicada",
+    "resolvedMsg": "Comentario resuelto",
+    "reopened": "Comentario reabierto",
+    "removed": "Comentario eliminado",
+    "emptyTitle": "Ningún comentario",
+    "emptyDesc": "Cambia el filtro o espera a que el equipo comente en las páginas."
+  },
+  "reviews": {
+    "title": "Revisiones",
+    "subtitle": "Páginas que pasaron su fecha de revisión o que fueron marcadas para revisar.",
+    "page": "Página",
+    "space": "Espacio",
+    "owner": "Responsable",
+    "due": "Vencimiento",
+    "status": "Situación",
+    "overdue": "Atraso",
+    "days": "{{count}} días",
+    "everyDays": "Revisión cada {{count}} días",
+    "markReviewed": "Marcar como revisada",
+    "marked": "Página marcada como revisada",
+    "formulaHint": "El vencimiento es la última revisión más la periodicidad definida en la página.",
+    "emptyTitle": "Nada vencido",
+    "emptyDesc": "Todas las páginas están dentro del plazo de revisión.",
+    "kpi": {
+      "stale": "Desactualizadas",
+      "staleHint": "Pasaron su fecha de revisión",
+      "queue": "En la cola",
+      "queueHint": "Vencidas o marcadas para revisar",
+      "worst": "Mayor atraso",
+      "worstEmpty": "Ninguna página atrasada"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Perfil, organización, notificaciones y preferencias de lectura.",
+    "saved": "Preferencia guardada",
+    "tabs": {
+      "profile": "Perfil",
+      "org": "Organización",
+      "notifications": "Notificaciones",
+      "appearance": "Apariencia"
+    },
+    "profile": {
+      "title": "Datos del perfil",
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Función",
+      "saved": "Perfil actualizado"
+    },
+    "org": {
+      "title": "Datos de la organización",
+      "name": "Nombre",
+      "domain": "Dirección del centro de ayuda",
+      "plan": "Plan",
+      "team": "Equipo",
+      "saved": "Organización actualizada"
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "newComment": "Nuevo comentario",
+      "newCommentDesc": "Aviso cuando alguien comente en una página tuya.",
+      "staleReminder": "Página vencida",
+      "staleReminderDesc": "Recordatorio cuando una página pasa su fecha de revisión.",
+      "weeklyDigest": "Resumen semanal",
+      "weeklyDigestDesc": "Un resumen de las ediciones y de la cola de revisiones cada lunes."
+    },
+    "appearance": {
+      "dark": "Tema oscuro",
+      "darkDesc": "Vale para el centro de ayuda y para el área editorial.",
+      "language": "Idioma",
+      "languageHint": "Cambia la interfaz. El contenido de las páginas sigue en el idioma en que fue escrito."
+    },
+    "reset": {
+      "title": "Restaurar los datos de demostración",
+      "desc": "Devuelve espacios, páginas, versiones y comentarios a su estado original.",
+      "action": "Restaurar",
+      "done": "Datos de demostración restaurados"
+    }
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para recordar tus preferencias de lectura.",
+    "policy": "Política de privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La dirección no existe o la página fue movida.",
+    "back": "Volver al área editorial",
+    "home": "Ir al centro de ayuda"
+  }
+}
